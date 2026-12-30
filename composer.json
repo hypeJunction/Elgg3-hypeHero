@@ -17,7 +17,7 @@
 		}
 	],
 	"extra": {
-		"installer-name": "hypeHero"
+		"installer-name": "hypehero"
 	},
 	"require": {
 		"composer/installers": "~1.0",
